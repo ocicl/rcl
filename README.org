@@ -4,6 +4,6 @@ A Common Lisp interface to R, embedding the R interpreter through CFFI.
 
 |---------+------------------------------------------------------------|
 | source  | git:https://github.com/metarepl/rcl.git                    |
-| commit  | 0000000                                                    |
+| commit  | 4a61cfc                                                    |
 | systems | rcl                                                        |
 |---------+------------------------------------------------------------|
